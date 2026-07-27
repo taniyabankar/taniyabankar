@@ -1,4 +1,6 @@
 ## Hi there 👋
+my 1st repository
+author- taniya bankar
 
 <!--
 **taniyabankar/taniyabankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
